@@ -1,0 +1,12 @@
+# Ignore all PDF files
+*.pdf
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore venv files
+.venv
+
+# Ignore ipynb files
+*.ipynb
